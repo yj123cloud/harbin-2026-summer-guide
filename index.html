@@ -1,0 +1,1187 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>和大宝宝的哈尔滨之行</title>
+  <meta name="description" content="2026年5月30日至6月4日，初夏哈尔滨轻松旅行攻略：每日行程、公共交通、打车、步行、美食和雨天替代。">
+  <meta property="og:title" content="和大宝宝的哈尔滨之行">
+  <meta property="og:description" content="初夏哈尔滨轻松旅行攻略，适合直接发给同行人一起看。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-harbin-summer.png">
+  <link rel="preload" as="image" href="assets/hero-harbin-summer.png">
+  <style>
+    :root {
+      --ink: #172126;
+      --muted: #5b686b;
+      --paper: #fbf7ef;
+      --mist: #edf6f3;
+      --river: #176c83;
+      --deep-river: #0d4554;
+      --leaf: #5e8b50;
+      --brick: #a64932;
+      --amber: #d49a35;
+      --line: rgba(23, 33, 38, 0.15);
+      --shadow: 0 22px 60px rgba(29, 50, 50, 0.16);
+      --radius: 8px;
+      --max: 1180px;
+      color-scheme: light;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.32);
+      background: rgba(18, 37, 42, 0.82);
+      color: #fff;
+      backdrop-filter: blur(18px);
+    }
+
+    .nav-inner {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0;
+      white-space: nowrap;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-links a {
+      padding: 8px 10px;
+      border-radius: 999px;
+      color: rgba(255, 255, 255, 0.86);
+      text-decoration: none;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      outline: none;
+    }
+
+    .hero {
+      min-height: 82vh;
+      display: flex;
+      align-items: flex-end;
+      position: relative;
+      isolation: isolate;
+      background: url("assets/hero-harbin-summer.png") center / cover no-repeat;
+      color: #fff;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(90deg, rgba(8, 24, 28, 0.82), rgba(8, 24, 28, 0.36) 52%, rgba(8, 24, 28, 0.08)),
+        linear-gradient(0deg, rgba(8, 24, 28, 0.64), rgba(8, 24, 28, 0.05) 42%);
+    }
+
+    .hero-inner {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      padding: 88px 0 64px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #f5c977;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      max-width: 940px;
+      font-size: clamp(42px, 6vw, 76px);
+    }
+
+    h1 span {
+      display: block;
+    }
+
+    .hero-copy {
+      max-width: 700px;
+      margin: 20px 0 0;
+      font-size: clamp(17px, 2.1vw, 22px);
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 11px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      border-radius: 999px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .button.primary {
+      border-color: #f2c76b;
+      background: #f2c76b;
+      color: #142027;
+    }
+
+    .quick-strip {
+      background: #12262b;
+      color: #fff;
+    }
+
+    .quick-grid {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: rgba(255, 255, 255, 0.12);
+      border-left: 1px solid rgba(255, 255, 255, 0.12);
+      border-right: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .quick-item {
+      min-height: 112px;
+      padding: 18px;
+      background: #12262b;
+    }
+
+    .quick-item strong {
+      display: block;
+      font-size: 22px;
+      line-height: 1.2;
+      color: #f8d88d;
+    }
+
+    .quick-item span {
+      display: block;
+      margin-top: 6px;
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 14px;
+    }
+
+    section {
+      scroll-margin-top: 86px;
+    }
+
+    .section {
+      padding: 84px 0;
+    }
+
+    .section.alt {
+      background: var(--mist);
+    }
+
+    .section.deep {
+      background: #17343a;
+      color: #fff;
+    }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(280px, 0.52fr);
+      gap: 40px;
+      align-items: end;
+      margin-bottom: 34px;
+    }
+
+    .section-kicker {
+      margin: 0 0 9px;
+      color: var(--brick);
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      font-size: 13px;
+    }
+
+    .deep .section-kicker {
+      color: #f8d88d;
+    }
+
+    .section h2 {
+      font-size: clamp(30px, 4vw, 50px);
+    }
+
+    .section-lede {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .deep .section-lede {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .overview-copy {
+      padding: 28px 0;
+    }
+
+    .overview-copy p {
+      max-width: 680px;
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .notice-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .notice {
+      display: grid;
+      grid-template-columns: 104px minmax(0, 1fr);
+      gap: 16px;
+      padding: 16px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .notice b {
+      color: var(--deep-river);
+    }
+
+    .overview-media {
+      position: relative;
+      min-height: 480px;
+      overflow: hidden;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .overview-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .route-map {
+      display: grid;
+      gap: 16px;
+    }
+
+    .route-row {
+      display: grid;
+      grid-template-columns: 104px minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.62);
+    }
+
+    .route-row b {
+      color: var(--brick);
+    }
+
+    .route-row p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .day-list {
+      display: grid;
+      gap: 22px;
+    }
+
+    .day-card {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr);
+      gap: 28px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fffaf2;
+      box-shadow: 0 14px 36px rgba(29, 50, 50, 0.08);
+    }
+
+    .date-box {
+      border-right: 1px solid var(--line);
+      padding-right: 22px;
+    }
+
+    .date-box .date {
+      display: block;
+      color: var(--deep-river);
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .date-box .weekday {
+      display: block;
+      margin-top: 8px;
+      color: var(--brick);
+      font-weight: 800;
+    }
+
+    .date-box .tempo {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 5px 9px;
+      border: 1px solid rgba(23, 108, 131, 0.2);
+      border-radius: 999px;
+      color: var(--river);
+      font-size: 13px;
+      font-weight: 800;
+      background: #eef9f7;
+    }
+
+    .day-body h3 {
+      font-size: clamp(24px, 3vw, 34px);
+      color: var(--ink);
+    }
+
+    .day-body .summary {
+      margin: 12px 0 18px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .plan-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 20px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .plan-line li {
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: #edf6f3;
+      color: var(--deep-river);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .transport-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .transport-item {
+      padding: 14px 0 0;
+      border-top: 2px solid var(--line);
+    }
+
+    .transport-item b {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--brick);
+    }
+
+    .transport-item span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .food-note {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-left: 4px solid var(--amber);
+      background: #fff3d7;
+      color: #59431d;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .image-card {
+      overflow: hidden;
+      border-radius: var(--radius);
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: 0 14px 34px rgba(29, 50, 50, 0.08);
+    }
+
+    .image-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .image-card div {
+      padding: 16px;
+    }
+
+    .image-card h3 {
+      font-size: 20px;
+      margin-bottom: 7px;
+    }
+
+    .image-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .transport-board {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .mode-panel {
+      padding: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .mode-panel h3 {
+      font-size: 23px;
+      margin-bottom: 14px;
+      color: #f8d88d;
+    }
+
+    .mode-panel ul {
+      margin: 0;
+      padding-left: 19px;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .mode-panel li + li {
+      margin-top: 9px;
+    }
+
+    .food-grid,
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .mini-card {
+      min-height: 190px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fffaf2;
+    }
+
+    .mini-card h3 {
+      font-size: 20px;
+      color: var(--deep-river);
+      margin-bottom: 10px;
+    }
+
+    .mini-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .source-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .source-list a {
+      display: block;
+      padding: 14px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      color: rgba(255, 255, 255, 0.86);
+      text-decoration: none;
+    }
+
+    .source-list a:hover,
+    .source-list a:focus-visible {
+      color: #f8d88d;
+      outline: none;
+    }
+
+    .footer {
+      padding: 34px 0;
+      background: #102329;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 14px;
+    }
+
+    .footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 960px) {
+      .nav-inner {
+        min-height: 58px;
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 12px 0;
+        gap: 8px;
+      }
+
+      .hero {
+        min-height: 74vh;
+      }
+
+      .quick-grid,
+      .overview-grid,
+      .section-head,
+      .transport-board,
+      .food-grid,
+      .tips-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .image-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .day-card {
+        grid-template-columns: 1fr;
+      }
+
+      .date-box {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        padding-right: 0;
+        padding-bottom: 18px;
+      }
+
+      .transport-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-inner,
+      .wrap,
+      .hero-inner,
+      .quick-grid {
+        width: min(100% - 24px, var(--max));
+      }
+
+      .brand {
+        white-space: normal;
+      }
+
+      .hero-inner {
+        padding: 76px 0 44px;
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+
+      .section {
+        padding: 62px 0;
+      }
+
+      .quick-grid,
+      .overview-grid,
+      .section-head,
+      .transport-board,
+      .food-grid,
+      .tips-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .quick-item {
+        min-height: 92px;
+      }
+
+      .overview-media {
+        min-height: 320px;
+      }
+
+      .route-row,
+      .notice {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .day-card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="页面导航">
+    <div class="nav-inner">
+      <a class="brand" href="#top">和大宝宝的哈尔滨之行</a>
+      <div class="nav-links">
+        <a href="#overview">总览</a>
+        <a href="#itinerary">每日安排</a>
+        <a href="#transport">交通</a>
+        <a href="#food">美食</a>
+        <a href="#tips">清单</a>
+        <a href="#sources">来源</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026.05.30 晚到 / 06.04 早返</p>
+      <h1><span>和大宝宝的</span><span>哈尔滨之行</span></h1>
+      <p class="hero-copy">初夏版轻松攻略：住在中华巴洛克旁边，把老城建筑、松花江晚风、太阳岛绿意和哈尔滨老味道慢慢串起来。</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#itinerary">看每日行程</a>
+        <a class="button" href="#transport">先看交通</a>
+      </div>
+    </div>
+  </header>
+
+  <aside class="quick-strip" aria-label="行程速览">
+    <div class="quick-grid">
+      <div class="quick-item">
+        <strong>5晚6天</strong>
+        <span>周六晚到，周四早返，核心游玩4个整天</span>
+      </div>
+      <div class="quick-item">
+        <strong>公浴街2号</strong>
+        <span>以 J酒店为每天起终点，步行到中华巴洛克很近</span>
+      </div>
+      <div class="quick-item">
+        <strong>轻松不赶</strong>
+        <span>每天2到3个重点，午后可休息或临时调整</span>
+      </div>
+      <div class="quick-item">
+        <strong>三种交通</strong>
+        <span>每一天都写公共交通、打车、步行怎么选</span>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <section id="overview" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">OVERVIEW</p>
+            <h2>这趟旅行的节奏</h2>
+          </div>
+          <p class="section-lede">哈尔滨初夏适合把白天留给街区和公园，把傍晚留给江边。住在老道外旁边，最舒服的方式是“近处步行，跨区地铁，晚间打车”。</p>
+        </div>
+
+        <div class="overview-grid">
+          <div class="overview-copy">
+            <p>这版不塞满打卡点，而是把每天安排成一个清晰主题：第一天经典老城，第二天太阳岛，第三天博物馆和果戈里街区，第四天中华巴洛克深度散步。遇到阵雨时，把室外段缩短，转到博物馆、商场、咖啡和餐厅。</p>
+            <p>行程里所有时间都是“旅行中好用的估算”，不是精确到分钟的调度。太平机场、景区营业、机场巴士和天气在出行前一天再复核一次，会更稳。</p>
+            <div class="notice-list">
+              <div class="notice">
+                <b>住宿基点</b>
+                <span>哈尔滨江景·J酒店，公浴街2号。附近就是老道外和中华巴洛克，适合晚饭后短散步。</span>
+              </div>
+              <div class="notice">
+                <b>穿搭建议</b>
+                <span>初夏昼夜温差明显，白天短袖加薄外套，晚上江边建议带防风外套。</span>
+              </div>
+              <div class="notice">
+                <b>路线原则</b>
+                <span>3公里以内优先步行或打车，跨江去太阳岛优先地铁2号线，晚到早返优先打车。</span>
+              </div>
+            </div>
+          </div>
+          <figure class="overview-media">
+            <img src="assets/old-town.png" alt="初夏哈尔滨中央大街和圣索菲亚教堂插画">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" aria-label="路线摘要">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">ROUTE LOGIC</p>
+            <h2>把城市分成四块走</h2>
+          </div>
+          <p class="section-lede">这样安排可以少折返：老道外住处本身就是一个景点，中央大街和江边放在同一天，太阳岛单独给半天以上。</p>
+        </div>
+        <div class="route-map">
+          <div class="route-row">
+            <b>老道外</b>
+            <p>酒店、中华巴洛克、靖宇街、老味道餐馆。步行友好，适合晚到当天和最后一晚。</p>
+          </div>
+          <div class="route-row">
+            <b>道里老城</b>
+            <p>圣索菲亚、中央大街、防洪纪念塔、斯大林公园。适合从下午走到黄昏。</p>
+          </div>
+          <div class="route-row">
+            <b>松北江岸</b>
+            <p>太阳岛、轮渡或索道、江景散步。公共交通用2号线，打车适合多人或下雨。</p>
+          </div>
+          <div class="route-row">
+            <b>南岗街区</b>
+            <p>黑龙江省博物馆、哈尔滨站、果戈里大街、圣阿列克谢耶夫教堂。雨天也能执行。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="itinerary" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">ITINERARY</p>
+            <h2>每日安排</h2>
+          </div>
+          <p class="section-lede">每一天都给公共交通、打车、步行三个版本。轻松版的关键是保留机动时间，遇到想多待的地方就让它多待一会儿。</p>
+        </div>
+
+        <div class="day-list">
+          <article class="day-card">
+            <div class="date-box">
+              <span class="date">5/30</span>
+              <span class="weekday">周六 · 晚到</span>
+              <span class="tempo">只入住不硬逛</span>
+            </div>
+            <div class="day-body">
+              <h3>太平机场到酒店，老道外轻量觅食</h3>
+              <p class="summary">晚班机到达后，把目标压到“顺利入住、吃点热乎的、早点休息”。如果落地较早，可以在中华巴洛克外圈走20分钟。</p>
+              <ul class="plan-line">
+                <li>太平机场</li>
+                <li>J酒店入住</li>
+                <li>靖宇街附近晚饭</li>
+                <li>早休息</li>
+              </ul>
+              <div class="transport-grid">
+                <div class="transport-item">
+                  <b>公共交通</b>
+                  <span>机场巴士进市区后再打车到公浴街2号。晚间班次以到达层公示为准，行李多时不建议硬转车。</span>
+                </div>
+                <div class="transport-item">
+                  <b>打车</b>
+                  <span>机场到酒店约45到60分钟，夜间最省心。上车前确认目的地为道外区公浴街2号。</span>
+                </div>
+                <div class="transport-item">
+                  <b>步行</b>
+                  <span>入住后只走酒店周边：中华巴洛克外圈、靖宇街餐馆，控制在20到30分钟。</span>
+                </div>
+              </div>
+              <div class="food-note">晚饭方向：锅包肉、熏酱、饺子、砂锅都适合第一晚。太晚就选酒店附近营业中的小馆，别为了网红店折腾。</div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="date-box">
+              <span class="date">5/31</span>
+              <span class="weekday">周日 · 老城经典</span>
+              <span class="tempo">下午到傍晚最美</span>
+            </div>
+            <div class="day-body">
+              <h3>圣索菲亚、中央大街和松花江晚风</h3>
+              <p class="summary">第一整天走哈尔滨最经典的城市名片。上午慢起，午后进道里区，傍晚从防洪纪念塔走到斯大林公园，光线和江风都更舒服。</p>
+              <ul class="plan-line">
+                <li>圣索菲亚教堂广场</li>
+                <li>中央大街</li>
+                <li>马迭尔/冷饮</li>
+                <li>防洪纪念塔</li>
+                <li>斯大林公园</li>
+              </ul>
+              <div class="transport-grid">
+                <div class="transport-item">
+                  <b>公共交通</b>
+                  <span>中华巴洛克街区站乘3号线到兆麟公园或人民广场一带，再步行串联索菲亚和中央大街。</span>
+                </div>
+                <div class="transport-item">
+                  <b>打车</b>
+                  <span>酒店到圣索菲亚约15到25分钟，适合午后热、下雨或两个人都不想转车时。</span>
+                </div>
+                <div class="transport-item">
+                  <b>步行</b>
+                  <span>景点之间步行最佳：索菲亚到中央大街约15分钟，中央大街走到江边约20分钟。</span>
+                </div>
+              </div>
+              <div class="food-note">吃饭方向：午后在中央大街吃俄式简餐或咖啡，晚饭回老道外吃东北菜，会比景区主街更从容。</div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="date-box">
+              <span class="date">6/1</span>
+              <span class="weekday">周一 · 太阳岛</span>
+              <span class="tempo">绿意和江景日</span>
+            </div>
+            <div class="day-body">
+              <h3>太阳岛半日慢逛，下午给江边机动</h3>
+              <p class="summary">太阳岛适合上午进园，树荫、草地和水边慢慢走。午后看体力选择轮渡、索道、咖啡或回酒店休息。</p>
+              <ul class="plan-line">
+                <li>太阳岛风景区</li>
+                <li>园内散步</li>
+                <li>江边咖啡</li>
+                <li>轮渡或索道机动</li>
+              </ul>
+              <div class="transport-grid">
+                <div class="transport-item">
+                  <b>公共交通</b>
+                  <span>中华巴洛克街区站乘3号线到人民广场，换2号线到太阳岛站。跨江这段优先地铁，稳定不堵。</span>
+                </div>
+                <div class="transport-item">
+                  <b>打车</b>
+                  <span>酒店到太阳岛约25到40分钟，周末和景区门口可能排队，回程可走到更好叫车的位置。</span>
+                </div>
+                <div class="transport-item">
+                  <b>步行</b>
+                  <span>园内步行量可控，建议走2到4公里。热的时候用观光车或直接缩短环线。</span>
+                </div>
+              </div>
+              <div class="food-note">雨天替代：太阳岛改短线，下午回道里区室内咖啡或商场；如果雨大，直接把6/2博物馆行程提前。</div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="date-box">
+              <span class="date">6/2</span>
+              <span class="weekday">周二 · 南岗文化</span>
+              <span class="tempo">适合雨天</span>
+            </div>
+            <div class="day-body">
+              <h3>省博、哈尔滨站、果戈里大街</h3>
+              <p class="summary">这一天更偏城市文化和街区观察。省博放上午，午饭后看哈尔滨站外观，再去果戈里大街和圣阿列克谢耶夫教堂。</p>
+              <ul class="plan-line">
+                <li>黑龙江省博物馆</li>
+                <li>哈尔滨站外观</li>
+                <li>果戈里大街</li>
+                <li>圣阿列克谢耶夫教堂</li>
+              </ul>
+              <div class="transport-grid">
+                <div class="transport-item">
+                  <b>公共交通</b>
+                  <span>中华巴洛克街区站乘3号线到人民广场，换2号线到博物馆站。果戈里段可公交、地铁加步行。</span>
+                </div>
+                <div class="transport-item">
+                  <b>打车</b>
+                  <span>酒店到省博约20到35分钟。雨天或展馆预约时间紧，直接打车更稳。</span>
+                </div>
+                <div class="transport-item">
+                  <b>步行</b>
+                  <span>省博到哈尔滨站外观可步行或短打车，果戈里街区建议分段走，别从酒店一路走过去。</span>
+                </div>
+              </div>
+              <div class="food-note">提示：黑龙江省博物馆通常周一闭馆，周二安排正合适；参观前看官方预约和当日开放信息。</div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="date-box">
+              <span class="date">6/3</span>
+              <span class="weekday">周三 · 老道外</span>
+              <span class="tempo">把附近走透</span>
+            </div>
+            <div class="day-body">
+              <h3>中华巴洛克深度 citywalk，晚上整理行李</h3>
+              <p class="summary">最后一个完整白天少折腾，把住处周边走舒服。中华巴洛克、靖宇街、老字号餐馆都在附近，傍晚按心情二选一去哈药六厂外观或群力江边。</p>
+              <ul class="plan-line">
+                <li>中华巴洛克</li>
+                <li>靖宇街</li>
+                <li>老道外午饭</li>
+                <li>哈药六厂或群力江边</li>
+                <li>整理行李</li>
+              </ul>
+              <div class="transport-grid">
+                <div class="transport-item">
+                  <b>公共交通</b>
+                  <span>中华巴洛克就在酒店周边。去群力可坐3号线到体育公园方向，去哈药六厂建议公交或打车。</span>
+                </div>
+                <div class="transport-item">
+                  <b>打车</b>
+                  <span>老道外到哈药六厂外观约20到30分钟，到群力江边约25到40分钟。傍晚打车比绕车省力。</span>
+                </div>
+                <div class="transport-item">
+                  <b>步行</b>
+                  <span>今天主打步行，街区慢走2到3小时足够。注意老街路面和车流，拍照别站在路中间。</span>
+                </div>
+              </div>
+              <div class="food-note">晚饭方向：老道外东北菜、熏酱、烧烤、饺子都适合收尾。第二天早返，晚上别排太久的队。</div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="date-box">
+              <span class="date">6/4</span>
+              <span class="weekday">周四 · 早返</span>
+              <span class="tempo">保守到机场</span>
+            </div>
+            <div class="day-body">
+              <h3>从酒店去太平机场</h3>
+              <p class="summary">早返这天不安排景点。提前一晚约好车或看好叫车等待时间，早餐和退房都留余量。</p>
+              <ul class="plan-line">
+                <li>退房</li>
+                <li>太平机场</li>
+                <li>返程</li>
+              </ul>
+              <div class="transport-grid">
+                <div class="transport-item">
+                  <b>公共交通</b>
+                  <span>如果航班不早，可打车到就近机场巴士上车点，再乘机场巴士。早班不建议完全依赖公交接驳。</span>
+                </div>
+                <div class="transport-item">
+                  <b>打车</b>
+                  <span>建议预留60到75分钟路上时间，再叠加值机安检时间。早高峰和雨天继续加余量。</span>
+                </div>
+                <div class="transport-item">
+                  <b>步行</b>
+                  <span>只保留酒店到上车点的短步行。行李多时让车停到酒店门口或最近可停车处。</span>
+                </div>
+              </div>
+              <div class="food-note">前一晚准备：证件、充电器、伴手礼、雨伞和外套单独放好，早上别拆箱重找。</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" aria-label="景点插图">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SCENES</p>
+            <h2>最值得留下时间的画面</h2>
+          </div>
+          <p class="section-lede">这几处不只是“到此一游”，更适合慢下来拍照、散步、吃点东西。</p>
+        </div>
+        <div class="image-grid">
+          <article class="image-card">
+            <img src="assets/old-town.png" alt="中央大街和圣索菲亚教堂初夏插画">
+            <div>
+              <h3>索菲亚和中央大街</h3>
+              <p>下午去，傍晚走到江边，光线更柔和，人也会从匆忙变成散步状态。</p>
+            </div>
+          </article>
+          <article class="image-card">
+            <img src="assets/sun-island.png" alt="太阳岛初夏绿意插画">
+            <div>
+              <h3>太阳岛</h3>
+              <p>上午进园最舒服，初夏树荫和水边都很友好，适合轻松拍照。</p>
+            </div>
+          </article>
+          <article class="image-card">
+            <img src="assets/baroque-food.png" alt="中华巴洛克美食街初夏夜景插画">
+            <div>
+              <h3>中华巴洛克</h3>
+              <p>离酒店近，是这趟行程的生活感底色。白天看建筑，晚上吃老味道。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="transport" class="section deep">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">TRANSPORT</p>
+            <h2>交通怎么选</h2>
+          </div>
+          <p class="section-lede">住在公浴街2号，最有用的地铁站是3号线“中华巴洛克街区”。去太阳岛、中央大街、博物馆都能通过3号线转2号线解决。</p>
+        </div>
+        <div class="transport-board">
+          <article class="mode-panel">
+            <h3>公共交通</h3>
+            <ul>
+              <li>酒店周边：步行到中华巴洛克街区站，坐3号线进入地铁网。</li>
+              <li>去太阳岛：3号线到人民广场，换2号线到太阳岛站。</li>
+              <li>去省博：3号线到人民广场，换2号线到博物馆站。</li>
+              <li>机场巴士适合航班时间宽裕时使用，到达后以现场线路和班次为准。</li>
+            </ul>
+          </article>
+          <article class="mode-panel">
+            <h3>打车</h3>
+            <ul>
+              <li>太平机场往返酒店优先打车，尤其晚到和早返。</li>
+              <li>市区短途两人同行时，打车常比换乘更舒服。</li>
+              <li>雨天、饭点、景区闭园后叫车会慢，提前10到15分钟下单。</li>
+              <li>目的地写清“道外区公浴街2号”，避免搜到同名酒店。</li>
+            </ul>
+          </article>
+          <article class="mode-panel">
+            <h3>步行</h3>
+            <ul>
+              <li>中央大街、索菲亚、防洪纪念塔之间适合连续步行。</li>
+              <li>中华巴洛克和靖宇街适合从酒店直接慢走。</li>
+              <li>太阳岛园内按体力走2到4公里，热了就缩短路线。</li>
+              <li>江边风大，晚上步行记得带薄外套。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="food" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">FOOD</p>
+            <h2>吃什么更有哈尔滨感</h2>
+          </div>
+          <p class="section-lede">不强行追单店，按区域和品类找会更轻松。老道外适合正餐，中央大街适合冷饮和咖啡，南岗适合顺路吃。</p>
+        </div>
+        <div class="food-grid">
+          <article class="mini-card">
+            <h3>老道外正餐</h3>
+            <p>锅包肉、熏酱、扒肉、坛肉、家常凉菜。住得近，适合晚饭慢慢吃。</p>
+          </article>
+          <article class="mini-card">
+            <h3>中央大街小吃</h3>
+            <p>马迭尔冷饮、俄式面包、咖啡、红肠。边走边买，不用把它当一顿正餐。</p>
+          </article>
+          <article class="mini-card">
+            <h3>江边轻食</h3>
+            <p>太阳岛和江边适合咖啡、简餐、饮料。天气好就把下午留给户外。</p>
+          </article>
+          <article class="mini-card">
+            <h3>伴手礼</h3>
+            <p>红肠、列巴、格瓦斯、俄式糖果。最后一天前一晚买好，别早上赶。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tips" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">PACKING</p>
+            <h2>行前清单和雨天预案</h2>
+          </div>
+          <p class="section-lede">初夏哈尔滨不是冬季装备局，但早晚、江边、阵雨都需要一点余量。</p>
+        </div>
+        <div class="tips-grid">
+          <article class="mini-card">
+            <h3>衣物</h3>
+            <p>短袖、薄外套、防风外套、舒服的鞋。江边晚上和雨后会凉。</p>
+          </article>
+          <article class="mini-card">
+            <h3>随身</h3>
+            <p>折叠伞、防晒、充电宝、纸巾、少量现金。太阳岛和citywalk都用得上。</p>
+          </article>
+          <article class="mini-card">
+            <h3>预约</h3>
+            <p>省博、热门餐厅、返程用车出发前确认。周一闭馆类信息尤其要看。</p>
+          </article>
+          <article class="mini-card">
+            <h3>雨天</h3>
+            <p>把省博和咖啡提前，把太阳岛压缩。雨停后再去江边和中央大街。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources" class="section deep">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SOURCES</p>
+            <h2>信息来源和复核提醒</h2>
+          </div>
+          <p class="section-lede">景区开放、地铁站点和机场巴士可能调整。出发前一天请再用地图、航旅和景区官方渠道复核。</p>
+        </div>
+        <ul class="source-list">
+          <li><a href="https://wlt.hlj.gov.cn/wlt/c114254/202604/c00_31930097.shtml" target="_blank" rel="noreferrer">黑龙江省文化和旅游厅：太阳岛风景区2026年开园及开放时间信息</a></li>
+          <li><a href="https://www.museumschina.cn/museums/details?id=202208231955041299" target="_blank" rel="noreferrer">博物中国：黑龙江省博物馆详情和开放信息</a></li>
+          <li><a href="https://www.hlj.gov.cn/hlj/zmjd/202412/c00_31795658.shtml" target="_blank" rel="noreferrer">黑龙江省人民政府：中华巴洛克历史文化街区介绍</a></li>
+          <li><a href="https://www.metroman.cn/cities/harbin/lines/line-3" target="_blank" rel="noreferrer">MetroMan：哈尔滨地铁3号线站点信息</a></li>
+          <li><a href="https://www.metroman.cn/cities/harbin/lines/line-2" target="_blank" rel="noreferrer">MetroMan：哈尔滨地铁2号线站点信息</a></li>
+          <li><a href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97" target="_blank" rel="noreferrer">中央大街基础资料</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>和大宝宝的哈尔滨之行</span>
+      <span>静态网页，可通过 GitHub Pages 分享给同行人。</span>
+    </div>
+  </footer>
+</body>
+</html>
